@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arathi KV Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Swiper CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Portfolio<span>.</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active-link">Home</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">About</a>
+          </li>
+          <li class="nav__item">
+            <a href="#skills" class="nav__link">Skills</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">Projects</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+
+        <button class="nav__close" id="nav-close" aria-label="Close navigation menu">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open navigation menu">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main">
+    <!-- HOME / HERO -->
+    <section class="hero section" id="home">
+      <div class="hero__container container grid">
+        <div class="hero__data">
+          <span class="hero__greeting">Hello, I'm</span>
+          <h1 class="hero__title">ARATHI BHARATHAN</h1>
+          <p class="hero__role">I'm a <span id="typed-role"></span></p>
+          <p class="hero__description">
+            I guide students, lead academic teams, and create engaging educational 
+            content through mentoring, leadership, and video presentation.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="button">
+              Contact Me <i class="ri-arrow-right-up-line"></i>
+            </a>
+            <a href="#projects" class="button button--ghost">View Work</a>
+          </div>
+
+          <div class="hero__socials">
+            <a href="https://github.com/arathibharathan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="ri-github-line"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/arathi-bharathan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="ri-linkedin-box-line"></i>
+            </a>
+            <!-- <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">
+              <i class="ri-dribbble-line"></i>
+            </a> -->
+            <a href="https://www.instagram.com/_arathi_bharathan_/?igsh=YTZpNnViYmRobGJr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="ri-instagram-line"></i>
+            </a>
+            
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob">
+            <img src="assets/img/profile.jpeg" alt="Bianca Vance portrait" class="hero__img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+        <div class="about__media">
+          <img src="assets/img/About.jpeg" alt="Workspace and design notes" class="about__img" />
+        </div>
+
+        <div class="about__content">
+          <span class="section__subtitle">About Me</span>
+          <h2 class="section__title">Empowering Students Through Mentoring, Leadership & Creativity</h2>
+          <p class="about__description">
+            With experience as a MERN Stack Mentor, Academic Head, and Academic Advisor, 
+            I specialize in technical mentoring, academic management, student development, 
+            and effective communication. I am also passionate about video presentation and 
+            creating engaging educational content.
+          </p>
+
+          <!-- <div class="about__stats">
+            <div class="about__stat-box">
+              <h3 class="about__stat-number">02+</h3>
+              <span class="about__stat-label">Years Experience</span>
+            </div>
+            <div class="about__stat-box">
+              <h3 class="about__stat-number">35+</h3>
+              <span class="about__stat-label">Completed Projects</span>
+            </div>
+            <div class="about__stat-box">
+              <h3 class="about__stat-number">20+</h3>
+              <span class="about__stat-label">Happy Clients</span>
+            </div>
+          </div> -->
+
+          <a href="#contact" class="button">
+            Let's Collaborate <i class="ri-send-plane-line"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <!-- <section class="skills section" id="skills">
+      <div class="container">
+        <span class="section__subtitle">Skills</span>
+        <h2 class="section__title">Core Technologies &amp; Tools</h2>
+
+        <div class="skills__grid">
+          <article class="skills__card">
+            <i class="ri-html5-line skills__icon"></i>
+            <h3 class="skills__name">Semantic HTML5</h3>
+            <p class="skills__text">Accessible markup, SEO-friendly structure, and clean landmarks.</p>
+          </article>
+
+          <article class="skills__card">
+            <i class="ri-css3-line skills__icon"></i>
+            <h3 class="skills__name">Modern CSS3</h3>
+            <p class="skills__text">CSS variables, Flexbox, Grid, fluid spacing, and responsive breakpoints.</p>
+          </article>
+
+          <article class="skills__card">
+            <i class="ri-javascript-line skills__icon"></i>
+            <h3 class="skills__name">JavaScript (ES6+)</h3>
+            <p class="skills__text">DOM interactions, state handling, sliders, and form workflows.</p>
+          </article>
+
+          <article class="skills__card">
+            <i class="ri-layout-masonry-line skills__icon"></i>
+            <h3 class="skills__name">UI &amp; Motion</h3>
+            <p class="skills__text">Swiper carousels, ScrollReveal transitions, and typed headlines.</p>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+
+
+<section class="skills section" id="skills">
+  <div class="container">
+    <span class="section__subtitle">My Expertise</span>
+    <h2 class="section__title">Core Skills &amp; Expertise</h2>
+
+    <div class="skills__grid">
+
+      <article class="skills__card">
+        <i class="ri-code-box-line skills__icon"></i>
+        <h3 class="skills__name">MERN Stack Mentoring</h3>
+        <p class="skills__text">
+          Guiding students in web development, MERN Stack concepts,
+          technical skills, and practical project development.
+        </p>
+      </article>
+
+      <article class="skills__card">
+        <i class="ri-graduation-cap-line skills__icon"></i>
+        <h3 class="skills__name">Academic Management</h3>
+        <p class="skills__text">
+          Managing academic activities, planning learning schedules,
+          coordinating reviews, and monitoring student performance.
+        </p>
+      </article>
+
+      <article class="skills__card">
+        <i class="ri-user-heart-line skills__icon"></i>
+        <h3 class="skills__name">Student Mentoring</h3>
+        <p class="skills__text">
+          Supporting students through personal guidance,
+          progress tracking, motivation, and effective communication.
+        </p>
+      </article>
+
+      <article class="skills__card">
+        <i class="ri-video-line skills__icon"></i>
+        <h3 class="skills__name">Video Presentation</h3>
+        <p class="skills__text">
+          Creating educational videos, presenting technical topics,
+          developing engaging content, and sharing knowledge effectively.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- video & images -->
+
+
+<!-- Creative Showcase Section -->
+<section class="work section" id="work">
+  <div class="container">
+
+    <div class="work__header">
+      <div>
+        <span class="section__subtitle">Portfolio Highlights</span>
+        <h2 class="section__title">My Creative Showcase</h2>
+      </div>
+      <p class="work__intro">
+        Exploring creativity through educational videos, technical
+        presentations, academic activities, and visual storytelling.
+      </p>
+    </div>
+
+    <div class="work__grid">
+
+      <!-- Featured Video -->
+      <article class="work__card work__featured">
+        <div class="work__media">
+          <video controls poster="/Thumbs/pngtree-digital-network-matrix-abstract-tech-lines-interconnected-with-dots-in-3d-image_3735303.jpg">
+            <source src="/Videos& Images/Video5.mp4" type="video/mp4">
+          </video>
+          <span class="work__tag">Introducing dots</span>
+        </div>
+        <div class="work__content">
+          <span class="work__category">Video Presentation</span>
+          <h3>Introducing dots</h3>
+          <p>
+            Dots are remarkably capable, always-on agents built to handle everything.
+          </p>
+        </div>
+      </article>
+
+      <!-- Second Video -->
+      <article class="work__card work__side">
+        <div class="work__media">
+          <video controls poster="/Thumbs/Von-Neumann-vs.-Neuromorphic-Computing.jpeg">
+            <source src="/Videos& Images/Video4.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="work__content">
+          <span class="work__category">Neuromorphic computing</span>
+          <h3>Technical Presentations</h3>
+          <p>Neuromorphic computing is a computing approach inspired by the human brain's structure and function.</p>
+        </div>
+      </article>
+
+      <!-- Image 1 -->
+      <article class="work__card">
+        <div class="work__media">
+          <img src="/Videos& Images/Img1.jpeg" alt="Academic mentoring activities">
+        </div>
+        <div class="work__content">
+          <span class="work__category">Leadership</span>
+          <h3>Academic Mentoring</h3>
+          <p>Guiding students and supporting their learning journey.</p>
+        </div>
+      </article>
+
+      <!-- Image 2 -->
+      <article class="work__card">
+        <div class="work__media">
+          <img src="/Videos& Images/Img3.jpeg" alt="Professional achievements">
+        </div>
+        <div class="work__content">
+          <span class="work__category">Achievements</span>
+          <h3>Professional Journey</h3>
+          <p>Memorable moments, achievements, and experiences.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Video link -->
+
+
+<!-- Social Media Showcase -->
+<section class="showcase section" id="showcase">
+  <div class="container">
+
+    <div class="showcase__header">
+      <div>
+        <span class="section__subtitle">My Work & Creations</span>
+        <h2 class="section__title">Videos & Presentations</h2>
+      </div>
+
+      
+      <p class="showcase__intro">
+        Explore my educational presentations, creative videos,
+        and content shared across social media.
+      </p>
+    </div>
+
+    <!-- YouTube Section -->
+    <div class="showcase__platform">
+      <div class="showcase__platform-title">
+        <i class="ri-youtube-fill"></i>
+        <h3>YouTube Videos</h3>
+      </div>
+
+    
+<div class="showcase__youtube-grid">
+
+  <!-- First Video -->
+  <article class="showcase__card">
+    <div class="showcase__video">
+      <iframe
+        src="https://www.youtube.com/embed/W9G_NWlVc3I"
+        title="My Educational Video Presentation"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>YouTube Presentation</span>
+      <h4>My Educational Video Presentation</h4>
+    </div>
+  </article>
+
+  <!-- Second Video -->
+  <article class="showcase__card">
+    <div class="showcase__video">
+      <iframe
+  src="https://www.youtube.com/embed/t2syGc9EV2E"
+  title="My Video Presentation"
+  allowfullscreen>
+</iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>YouTube Presentation</span>
+      <h4>My Second Video Presentation</h4>
+    </div>
+  </article>
+
+</div>
+
+
+
+
+
+
+<div class="showcase__youtube-grid">
+
+  <!-- First Video -->
+  <article class="showcase__card">
+    <div class="showcase__video">
+      <iframe
+        src="https://www.youtube.com/embed/290gBiNmk9Q"
+        title="My First Educational Video Presentation"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>YouTube Presentation</span>
+      <h4>My First Video Presentation</h4>
+    </div>
+  </article>
+
+  <!-- Second Video -->
+  <article class="showcase__card">
+    <div class="showcase__video">
+      <iframe
+        src="https://www.youtube.com/embed/PqXlTg2RNMg"
+        title="My Second Educational Video Presentation"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>YouTube Presentation</span>
+      <h4>My Second Video Presentation</h4>
+    </div>
+  </article>
+
+</div>
+
+
+    </div>
+
+    <!-- Instagram Section -->
+    <div class="showcase__platform instagram__platform">
+
+      <div class="showcase__platform-title">
+        <i class="ri-instagram-line"></i>
+        <h3>Instagram Reels</h3>
+      </div>
+
+      
+<div class="showcase__instagram-grid">
+
+  <!-- First Instagram Reel -->
+  <article class="showcase__card instagram__card">
+  <div class="instagram__video">
+    <iframe
+      src="https://www.instagram.com/reel/DdWSmu8t229/embed"
+      title="Instagram Reel"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="showcase__info">
+    <span>Instagram Reel</span>
+    <h4>Creative Video Presentation</h4>
+  </div>
+</article>
+ 
+
+  <!-- Second Instagram Reel -->
+  <article class="showcase__card instagram__card">
+    <div class="instagram__video">
+      <iframe
+        src="https://www.instagram.com/reel/DdbfijrNFNM/embed"
+        title="Instagram Reel 2"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>Instagram Reel</span>
+      <h4>Educational Content</h4>
+    </div>
+  </article>
+
+  <!-- Third Instagram Reel -->
+  <article class="showcase__card instagram__card">
+    <div class="instagram__video">
+      <iframe
+        src="https://www.instagram.com/reel/Dc_CkCVztij/embed"
+        title="Instagram Reel 3"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="showcase__info">
+      <span>Instagram Reel</span>
+      <h4>Creative Presentation</h4>
+    </div>
+  </article>
+
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+    <!-- PROJECTS -->
+    
+<section class="projects section" id="projects">
+  <div class="container">
+
+    <span class="section__subtitle">My Work</span>
+    <h2 class="section__title">Featured Projects</h2>
+
+    <div class="swiper projects__swiper">
+      <div class="swiper-wrapper">
+
+        <!-- Project 1: Appy Fizz -->
+        <article class="swiper-slide project__card">
+          <img
+            src="/Videos& Images/AppyFizz.webp"
+            alt="Appy Fizz Website"
+            class="project__img"
+          />
+
+          <div class="project__body">
+            <span class="project__tag">Web Development</span>
+            <h3 class="project__title">Appy Fizz Website</h3>
+
+            <p class="project__description">
+              A creative website inspired by Appy Fizz,
+              featuring an attractive design and responsive layout.
+            </p>
+
+            <a
+              href="https://github.com/arathibharathan/appy_fizz"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project__link">
+              GitHub Repository
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: Frooti -->
+        <article class="swiper-slide project__card">
+          <img
+            src="/Videos& Images/Frooti.jpg"
+            alt="Frooti Website"
+            class="project__img"
+          />
+
+          <div class="project__body">
+            <span class="project__tag">Web Development</span>
+            <h3 class="project__title">Frooti Website</h3>
+
+            <p class="project__description">
+              A product-based website featuring colourful
+              visuals, creative presentation and responsive design.
+            </p>
+
+            <a
+              href="https://github.com/arathibharathan/frooti"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project__link">
+              GitHub Repository
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: Piaggio -->
+        <article class="swiper-slide project__card">
+          <img
+            src="/Videos& Images/Piaggio.jpg"
+            alt="Piaggio Website"
+            class="project__img"
+          />
+
+          <div class="project__body">
+            <span class="project__tag">Web Development</span>
+            <h3 class="project__title">Piaggio Website</h3>
+
+            <p class="project__description">
+              A brand-inspired website showcasing product
+              information with a clean and user-friendly interface.
+            </p>
+
+            <a
+              href="https://github.com/arathibharathan/Piaggio"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project__link">
+              GitHub Repository
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="swiper-pagination"></div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- CONTACT -->
+    
+<section class="contact section" id="contact">
+  <div class="contact__container container grid">
+
+    <div class="contact__info">
+      <span class="section__subtitle">Get In Touch</span>
+
+      <h2 class="section__title">
+        Let's Connect!
+      </h2>
+
+      <p class="contact__description">
+        Thank you for visiting my portfolio!
+        I'm always happy to connect with people,
+        explore new opportunities, collaborate on
+        creative projects and share ideas.
+        Feel free to reach out to me.
+      </p>
+
+      <ul class="contact__details">
+
+        <li>
+          <i class="ri-mail-send-line"></i>
+          arathibharathanp@gmail.com
+        </li>
+
+        <li>
+          <i class="ri-map-pin-line"></i>
+          Calicut, Kerala, India
+        </li>
+
+        <li>
+          <i class="ri-github-fill"></i>
+          <a href="https://github.com/arathibharathan"
+             target="_blank">
+            GitHub Profile
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+    <form class="contact__form" id="contact-form">
+
+      <div class="form__group">
+        <label for="name" class="form__label">
+          Your Name
+        </label>
+
+        <input
+          type="text"
+          id="name"
+          name="user_name"
+          class="form__input"
+          placeholder="Enter your name"
+          required
+        />
+      </div>
+
+      <div class="form__group">
+        <label for="email" class="form__label">
+          Email Address
+        </label>
+
+        <input
+          type="email"
+          id="email"
+          name="user_email"
+          class="form__input"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <div class="form__group">
+        <label for="message" class="form__label">
+          Your Message
+        </label>
+
+        <textarea
+          id="message"
+          name="user_message"
+          rows="4"
+          class="form__input form__textarea"
+          placeholder="Write your message here..."
+          required>
+        </textarea>
+      </div>
+
+      <button type="submit" class="button">
+        Send Message
+        <i class="ri-send-plane-2-line"></i>
+      </button>
+
+      <p class="form__status"
+         id="form-status"
+         role="status"
+         aria-live="polite">
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <p class="footer__copy">&copy; <span id="year"></span> Bianca. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL UP -->
+  <a href="#home" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+    <i class="ri-arrow-up-line"></i>
+  </a>
+
+  <!-- Vendor Scripts: Typed.js, Swiper.js, ScrollReveal -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
